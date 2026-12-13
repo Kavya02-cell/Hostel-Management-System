@@ -119,6 +119,7 @@ The application will open in your web browser.
 
 The project uses MySQL to store and manage student, hostel, room, bed, allocation, transfer, fee and repair information.
 
+
 ### 8. Project Outcome
 
 The system provides a centralized platform for hostel administration, helping simplify room allocation, student management, fee tracking and repair workflows.
