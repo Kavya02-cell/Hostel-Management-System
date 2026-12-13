@@ -50,3 +50,76 @@ The system provides an organized and efficient approach to hostel administration
 ## Project Status
 Core modules and integrated testing completed.
 
+
+## Installation and Setup
+
+### 1. Prerequisites
+
+Install the following software:
+
+- Python
+- MySQL Server
+- MySQL Workbench
+- Visual Studio Code
+
+### 2. Clone the Repository
+
+```bash
+git clone https://github.com/Kavya02-cell/Hostel-Management-System.git
+cd Hostel-Management-System
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Database Configuration
+
+1. Open MySQL Workbench.
+2. Create the database named `hostel_management`.
+3. Import the provided SQL database dump.
+4. Create a `.env` file in the project folder.
+
+Add your own MySQL connection details:
+
+```env
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=your_mysql_password
+DB_NAME=hostel_management
+DB_PORT=3306
+```
+
+Do not upload your actual `.env` file or database password to GitHub.
+
+### 5. Run the Application
+
+Open the project folder in VS Code and execute:
+
+```bash
+streamlit run app.py
+```
+
+The application will open in your web browser.
+
+### 6. Project Files
+
+| File | Description |
+|---|---|
+| app.py | Main Streamlit application |
+| database.py | MySQL database connection |
+| requirements.txt | Required Python libraries |
+| test_connection.py | Database connection testing |
+| Dump20261213.sql | Database backup and sample data |
+| README.md | Project documentation |
+
+### 7. Database
+
+The project uses MySQL to store and manage student, hostel, room, bed, allocation, transfer, fee and repair information.
+
+### 8. Project Outcome
+
+The system provides a centralized platform for hostel administration, helping simplify room allocation, student management, fee tracking and repair workflows.
+
