@@ -119,6 +119,25 @@ The application will open in your web browser.
 
 The project uses MySQL to store and manage student, hostel, room, bed, allocation, transfer, fee and repair information.
 
+## Team Members
+
+| S.No. | Name             | Roll Number |
+| 1     | Kavya Reddy      | 25311A67D0  |
+| 2     | Deekshitha Reddy | 25311A67F2  |
+
+## Team Contributions
+
+Both team members collaboratively contributed to the development of the Hostel Management System.
+
+- Requirement analysis and project planning.
+- Database design and understanding of MySQL relationships.
+- Development and understanding of application modules.
+- Application integration, testing and debugging.
+- Validation of project functionality.
+- Project documentation and presentation preparation.
+
+Both members share responsibility for understanding the complete project architecture, database operations and application workflow.
+
 
 ### 8. Project Outcome
 
